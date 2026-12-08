@@ -1,3 +1,5 @@
+> **⚠️ This project is no longer maintained.**
+
 <p align="center"><img width=50% src="https://raw.githubusercontent.com/alteryx/compose/main/docs/source/images/compose.png" alt="Compose" /></p>
 <p align="center"><i>"Build better training examples in a fraction of the time."</i></p>
 <p align="center">
